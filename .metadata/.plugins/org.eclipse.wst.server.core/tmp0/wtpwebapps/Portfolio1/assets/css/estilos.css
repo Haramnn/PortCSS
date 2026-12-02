@@ -1,33 +1,26 @@
 @charset "UTF-8";
 
-/* ==========================================================================
-   Postagens e Notícias — tema "clube do vinil"
-   Paleta: aubergine (roxo escuro) + pinheiro (verde escuro) + argila/ocre.
-   Carregado DEPOIS do bootstrap.min.css, então sobrescreve as variáveis dele.
-   ========================================================================== */
-
-/* ---------- 1. Tokens ---------- */
 :root {
-    --ink:        #1a1021;   /* fundo da página (aubergine bem escuro) */
+    --ink:        #1a1021;   
     --ink-2:      #231429;
-    --plum:       #2f1a3a;   /* painéis, cards, menus */
+    --plum:       #2f1a3a;  
     --plum-2:     #28162f;
-    --plum-line:  #4a2f58;   /* bordas sobre ameixa */
-    --pine:       #16291f;   /* faixas e rodapé (verde escuro) */
+    --plum-line:  #4a2f58;   
+    --pine:       #16291f;   
     --pine-2:     #1e3a2a;
-    --moss:       #5d7a55;   /* detalhes verdes */
-    --clay:       #a2552f;   /* ação principal */
+    --moss:       #5d7a55;   
+    --clay:       #a2552f;   
     --clay-hi:    #bb673c;
-    --ochre:      #d4a24c;   /* destaque, foco, links */
-    --paper:      #efe4d0;   /* texto principal */
-    --paper-dim:  #bfb2a2;   /* texto secundário */
+    --ochre:      #d4a24c;   
+    --paper:      #efe4d0;   
+    --paper-dim:  #bfb2a2;   
     --rust:       #c4553b;
 
     --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
     --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* Mapeia os tokens para as variáveis do Bootstrap (tema escuro) */
+
 [data-bs-theme="dark"] {
     --bs-body-bg: var(--ink);
     --bs-body-color: var(--paper);
@@ -41,7 +34,7 @@
     --bs-link-hover-color-rgb: 232, 194, 122;
 }
 
-/* ---------- 2. Base ---------- */
+
 html {
     scroll-behavior: smooth;
 }
@@ -90,7 +83,7 @@ a {
     outline-offset: 2px;
 }
 
-/* ---------- 3. Navegação ---------- */
+
 .site-nav {
     position: sticky;
     top: 0;
@@ -195,7 +188,7 @@ a {
     font-size: .92rem;
 }
 
-/* ---------- 4. Botões ---------- */
+
 .btn {
     --bs-btn-border-radius: 8px;
     --bs-btn-font-weight: 600;
@@ -258,7 +251,7 @@ a {
     --bs-btn-active-border-color: #6a251e;
 }
 
-/* ---------- 5. Hero (página inicial) ---------- */
+
 .hero {
     position: relative;
     overflow: hidden;
@@ -294,7 +287,7 @@ a {
     gap: .75rem;
 }
 
-/* Disco de vinil feito só com CSS */
+
 .record {
     position: relative;
     width: min(470px, 100%);
@@ -379,7 +372,7 @@ a {
     to { transform: rotate(360deg); }
 }
 
-/* ---------- 6. Seções da home ---------- */
+
 .band {
     padding: clamp(2.5rem, 6vw, 4.5rem) 0;
 }
@@ -446,7 +439,7 @@ a {
     max-width: 46ch;
 }
 
-/* ---------- 7. Cabeçalho de página, painéis, texto corrido ---------- */
+
 .page-head {
     display: flex;
     flex-wrap: wrap;
@@ -526,7 +519,7 @@ a {
     word-break: break-word;
 }
 
-/* ---------- 8. Formulários ---------- */
+
 .form-label {
     font-weight: 600;
     font-size: .95rem;
@@ -604,7 +597,7 @@ form {
     font-weight: 400;
 }
 
-/* Telas de login / cadastro */
+
 .auth {
     max-width: 480px;
     margin: 0 auto;
@@ -639,7 +632,7 @@ form {
     color: var(--paper-dim);
 }
 
-/* ---------- 9. Alertas ---------- */
+
 .alert {
     --bs-alert-border-radius: 10px;
     --bs-alert-padding-x: 1.1rem;
@@ -665,7 +658,7 @@ form {
     --bs-alert-border-color: rgba(212, 162, 76, .5);
 }
 
-/* ---------- 10. Tabelas (listas de projetos e postagens) ---------- */
+
 .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -836,7 +829,6 @@ form {
     color: var(--paper-dim);
 }
 
-/* Telas pequenas: cada linha vira um bloco empilhado */
 @media (max-width: 767.98px) {
     .data-table thead {
         display: none;
@@ -883,7 +875,7 @@ form {
     }
 }
 
-/* ---------- 11. Notícias: "capas de disco" ---------- */
+
 .sleeves {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
@@ -905,7 +897,6 @@ form {
     z-index: 1;
 }
 
-/* o disco que "espia" por trás da capa */
 .cover::before {
     content: "";
     position: absolute;
@@ -1007,7 +998,7 @@ form {
     text-decoration: underline;
 }
 
-/* ---------- 12. Modal de confirmação ---------- */
+
 .modal-content {
     background: var(--plum);
     border: 1px solid var(--plum-line);
@@ -1023,7 +1014,7 @@ form {
     font-family: var(--font-display);
 }
 
-/* ---------- 13. Rodapé ---------- */
+
 .site-footer {
     flex-shrink: 0;
     margin-top: auto;
@@ -1066,7 +1057,7 @@ form {
     list-style: none;
 }
 
-/* ---------- 14. Páginas de erro ---------- */
+
 .error-page {
     max-width: 560px;
     margin: 0 auto;
@@ -1087,7 +1078,7 @@ form {
     margin-bottom: 1.75rem;
 }
 
-/* ---------- 15. Responsivo ---------- */
+
 @media (max-width: 991.98px) {
     .hero-grid {
         grid-template-columns: 1fr;
@@ -1123,7 +1114,7 @@ form {
     }
 }
 
-/* ---------- 16. Acessibilidade: menos movimento ---------- */
+
 @media (prefers-reduced-motion: reduce) {
     .disc {
         animation: none;

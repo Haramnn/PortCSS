@@ -3,6 +3,5 @@ INDEX VERSION 1.4+C:\Users\usuario\OneDrive\Desktop\prog\.metadata\.plugins\org.
 2503841658.index
 3507329454.index
 4068716365.index
-783530726.index
 2925042450.index
 3930756430.index

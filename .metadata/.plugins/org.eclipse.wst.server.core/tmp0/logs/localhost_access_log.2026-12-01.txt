@@ -1,0 +1,11 @@
+127.0.0.1 - - [01/Dec/2026:21:15:00 -0300] "GET / HTTP/1.1" 404 764
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/ HTTP/1.1" 200 8076
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/assets/js/bootstrap.bundle.min.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/assets/css/bootstrap.min.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/assets/img/cursos.png HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/assets/js/jquery-3.7.1.min.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:00 -0300] "GET /Portfolio1/assets/css/estilos.css HTTP/1.1" 200 23257
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:01 -0300] "GET /Portfolio1/assets/js/app.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:17 -0300] "GET /Portfolio1/home HTTP/1.1" 200 6234
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:17 -0300] "GET /Portfolio1/assets/css/estilos.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [01/Dec/2026:21:15:19 -0300] "GET /Portfolio1/contatos HTTP/1.1" 200 5880
